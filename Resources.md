@@ -22,27 +22,27 @@
 *Italicized* marks a resource that can be taken from the environment with minimal processing.
 ### Sabatier Reaction
 |**In**|**Out**|
-|-|-|
+|---|---|
 |*Carbon Dioxide*| Oxygen |
 |Hydrogen | Methane |
 ### Electrolysis of Water
 |**In**|**Out**|
-|-|-|
+|---|---|
 |*Water*| Oxygen |
 | | Hydrogen |
 ### Methane Reforming
 |**In**|**Out**|
-|-|-|
+|---|---|
 |Methane| Hydrogen |
 |*Water* | Carbon Monoxide |
 ### Carbon Monoxide Reforming
 |**In**|**Out**|
-|-|-|
+|---|---|
 |Carbon Monoxide | Carbon Dioxide |
 |*Water* | Hydrogen |
 ### Aluminum Smelting
 |**In**|**Out**|
-|-|-|
+|---|---|
 |*Alumina*| Aluminum |
 | Carbon | Carbon Dioxide |
 | | Carbon Monoxide |
