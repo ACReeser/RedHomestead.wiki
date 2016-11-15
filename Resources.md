@@ -1,4 +1,3 @@
-# Red Homestead Resources
 ## What Homesteaders Require
 1. Oxygen
 2. Carbon Dioxide Scrubbing
