@@ -1,0 +1,52 @@
+# Red Homestead Resources
+## What Homesteaders Require
+1. Oxygen
+2. Carbon Dioxide Scrubbing
+3. Water
+4. Food
+5. Shelter
+
+# In-Situ Resources
+## What Mars Has
+
+1. Carbon Dioxide (in atmosphere, in large quantities, and dry ice at the poles)
+2. Silicon and Oxygen (on surface, in silicate minerals, [with varying abundance](https://en.wikipedia.org/wiki/Composition_of_Mars#/media/File:Silicon_Map_Mars.jpg))
+4. Iron (on surface, and in [high purity meteorites](https://en.wikipedia.org/wiki/Composition_of_Mars#Meteorites))
+4. Water Ice (at poles and in deposits as permafrost)
+5. Aluminum (on surface, [as oxides](https://en.wikipedia.org/wiki/Composition_of_Mars#/media/File:PIA16572-MarsCuriosityRover-RoverSoils-20121203.jpg))
+6. Magnesium (on surface, as oxides)
+7. Calcium (on surface, as oxides)
+8. Sulfur (on surface, as oxides)
+9. Nickel (on surface, and in meteorites)
+
+## Resource Extraction
+*Italicized* marks a resource that can be taken from the environment with minimal processing.
+### Sabatier Reaction
+|**In**|**Out**|
+|-|-|
+|*Carbon Dioxide*| Oxygen |
+|Hydrogen | Methane |
+### Electrolysis of Water
+|**In**|**Out**|
+|-|-|
+|*Water*| Oxygen |
+| | Hydrogen |
+### Methane Reforming
+|**In**|**Out**|
+|-|-|
+|Methane| Hydrogen |
+|*Water* | Carbon Monoxide |
+### Carbon Monoxide Reforming
+|**In**|**Out**|
+|-|-|
+|Carbon Monoxide | Carbon Dioxide |
+|*Water* | Hydrogen |
+### Aluminum Smelting
+|**In**|**Out**|
+|-|-|
+|*Alumina*| Aluminum |
+| Carbon | Carbon Dioxide |
+| | Carbon Monoxide |
+
+## Implications to Gameplay Design
+Hydrogen needs to be cheap
