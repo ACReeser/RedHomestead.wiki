@@ -46,6 +46,14 @@
 |*Alumina*| Aluminum |
 | Carbon | Carbon Dioxide |
 | | Carbon Monoxide |
+### Fuel Cell
+|**In**|**Out**|
+|---|---|
+|Hydrogen| Water |
+| Oxygen | Power |
+
+## Resource Refinement
+[Notes on Steelmaking](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.660.8956&rep=rep1&type=pdf)
 
 ## Implications to Gameplay Design
 Hydrogen needs to be cheap
