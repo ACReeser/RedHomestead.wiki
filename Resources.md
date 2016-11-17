@@ -23,7 +23,7 @@
 ### Sabatier Reaction
 |**In**|**Out**|
 |---|---|
-|*Carbon Dioxide*| Oxygen |
+|*Carbon Dioxide*| Water |
 |Hydrogen | Methane |
 ### Electrolysis of Water
 |**In**|**Out**|
