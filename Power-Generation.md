@@ -17,7 +17,7 @@ Because Mars has no oxygen in the atmosphere, has no known deposits of hydrocarb
 |----------|-------|-----------|--------------|-----|-----|---------------|
 | SNAP-10A | UO2   | 12kg      | 1y           | .5  | 30  | 950kg         |
 | BES-5    | U-235 | 30kg      | 1y           | 3   | 100 | 385kg         |
-| TOPAZ    | UO2   | 12kg      | 3y           | 7.5 |    | 320kg         |
+| TOPAZ    | UO2   | 12kg      | 3y           | 7.5 | 150 | 320kg         |
 | SAFE     | UN    | ?         | ?            | 100 | 400 | 512kg         |
 
 ###Thermal decay
