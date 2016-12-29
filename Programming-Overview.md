@@ -49,5 +49,7 @@ A Monobehavior on the Canvas transform that is responsible for:
 #Data Structure Classes
 
 ##CuesAndPrompts.cs
+This class contains the structures and data for all the prompts when the player hovers over an interactable gameplay element. All of the data is static.
 
 ##ConstructionZone.cs Module and Resource classes
+This is where the enums for Modules and Resources and the mappings for Module Resource requirements are.
