@@ -17,6 +17,8 @@
 7. Calcium (on surface, as oxides)
 8. Sulfur (on surface, as oxides)
 9. Nickel (on surface, and in meteorites)
+10. Salt Flats ([on surface, incredibly regional](https://en.wikipedia.org/wiki/Chloride-bearing_deposits_on_Mars))
+11. Perchlorate ([on surface, .6% of soil](https://en.wikipedia.org/wiki/Perchlorate#On_Mars))
 
 ## Resource Extraction
 *Italicized* marks a resource that can be taken from the environment with minimal processing.
