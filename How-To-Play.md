@@ -22,14 +22,38 @@ Red Homestead is a survival base-building game set on the hostile surface of Mar
 
 Generally speaking, the strategy in Red Homestead is to build up the home base with the industrial capacity to produce enough oxygen, power, water, and food to be self-sufficient. 
 
+#Industry
+Colonists may build exterior buildings by going outside, opening the tool menu (Tab), and using the Blueprint gadget to select and plan an industrial component on the surface.
+
+##Basic Industrial Chain
+
+```
+Sabatier Reactor =>CH4=> Methane Storage
+                 =>H2O=> Splitter => Water Storage => Habitat 
+                                  => Electrolyzer  =>O2=> Habitat
+                                                   =>H2=> Hydrogen Storage
+
+Regolith Miner =>Regolith=> Water Extractor =>H2O=> Water Storage
+                            
+Water Storage =>H20=> Algae Farm =>O2=> Habitat
+                                 =>Biomass=> Storage
+```
+
+##Advanced Industrial Chain
+```
+Regolith Miner =>Silica=> Glass Furnace =>Glass=> Storage
+```
+
+#Economy
+
 ##Income
 
 Building a colony on Mars takes a lot of money.  Each week, a lump sum of cash will be deposited in your colony's bank account. Players are free to decide what to spend the money on, but should be very careful! If the colony runs out of money, emergency purchases of materials cannot happen!
 
 ##Market
-In the habitat, colonists may purchase resources to be delivered to the colony. There are several suppliers on Mars, and each has a different location, resource price and resource stock-on-hand. 
+In the habitat, colonists may purchase resources to be delivered to the colony from the large Terminal. There are several suppliers on Mars, and each has a different location, resource price and resource stock-on-hand. 
 
-###Shipping
+##Shipping
 Resources bought must be shipped to the colony. Three methods are available, with costs and delivery times varying wildly between them:
 
 1. Rover: costs per mile, with a slow delivery time
