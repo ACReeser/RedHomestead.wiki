@@ -2,12 +2,12 @@ Use F1 to bring up the Help menu at any time.
 
 [See here for the keyboard/mouse bindings.](https://github.com/ACReeser/RedHomestead/wiki/Keyboard-Input)
 
-#Starting a New Game
+# Starting a New Game
 Red Homestead plans to have a very customizable start game, with the ability to select perks and starter equipment. Currently, Quickstart is the only option available.
 
 After starting a new game, the player's new Martian colonist is started on Mars with a habitat, starter solar farm and hydrogen tank, and a rover.
 
-#Survival
+# Survival
 Red Homestead is a survival base-building game set on the hostile surface of Mars. The five basic needs are, in decreasing order of importance:
 
 1) Oxygen
@@ -22,10 +22,10 @@ Red Homestead is a survival base-building game set on the hostile surface of Mar
 
 Generally speaking, the strategy in Red Homestead is to build up the home base with the industrial capacity to produce enough oxygen, power, water, and food to be self-sufficient. 
 
-#Industry
+# Industry
 Colonists may build exterior buildings by going outside, opening the tool menu (Tab), and using the Blueprint gadget to select and plan an industrial component on the surface.
 
-##Basic Industrial Chain
+## Basic Industrial Chain
 
 ```
 Sabatier Reactor =>CH4=> Methane Storage
@@ -39,21 +39,21 @@ Water Storage =>H20=> Algae Farm =>O2=> Habitat
                                  =>Biomass=> Storage
 ```
 
-##Advanced Industrial Chain
+## Advanced Industrial Chain
 ```
 Regolith Miner =>Silica=> Glass Furnace =>Glass=> Storage
 ```
 
-#Economy
+# Economy
 
-##Income
+## Income
 
 Building a colony on Mars takes a lot of money.  Each week, a lump sum of cash will be deposited in your colony's bank account. Players are free to decide what to spend the money on, but should be very careful! If the colony runs out of money, emergency purchases of materials cannot happen!
 
-##Market
+## Market
 In the habitat, colonists may purchase resources to be delivered to the colony from the large Terminal. There are several suppliers on Mars, and each has a different location, resource price and resource stock-on-hand. 
 
-##Shipping
+## Shipping
 Resources bought must be shipped to the colony. Three methods are available, with costs and delivery times varying wildly between them:
 
 1. Rover: costs per mile, with a slow delivery time
