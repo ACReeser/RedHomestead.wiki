@@ -60,7 +60,9 @@
 
 ### 3D Metal Printing
 [Methods for Creating Metal Powders](http://riad.pk.edu.pl/~mnykiel/iim/KTM/MP/DOWNLOAD/pdf/CHAPT02.PDF)
+
 [Direct Metal Laser Sintering](https://en.wikipedia.org/wiki/Selective_laser_sintering)
+
 [Comparison of power requirements](https://sffsymposium.engr.utexas.edu/Manuscripts/2010/2010-25-Baumers.pdf)
 
 ## Implications to Gameplay Design
