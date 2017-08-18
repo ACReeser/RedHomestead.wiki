@@ -58,6 +58,8 @@
 ### Steelmaking
 [Notes on Steelmaking](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.660.8956&rep=rep1&type=pdf)
 
+[Continuous Casting](https://en.wikipedia.org/wiki/Continuous_casting#Direct_strip_casting)
+
 ### 3D Metal Printing
 [Methods for Creating Metal Powders](http://riad.pk.edu.pl/~mnykiel/iim/KTM/MP/DOWNLOAD/pdf/CHAPT02.PDF)
 
