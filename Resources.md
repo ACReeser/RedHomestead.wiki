@@ -56,6 +56,14 @@
 
 ## Resource Refinement
 
+### Methane Furnace
+|**In**|**Out**|
+|---|---|
+| Metal Ore | Molten Metal |
+| Methane | Water |
+| O2 | CO2 |
+| Power | |
+
 ### Hydrogen Furnace
 |**In**|**Out**|
 |---|---|
@@ -78,6 +86,13 @@
 | Molten Iron | Molten Steel |
 | Hydrogen | Water |
 | CO | CO |
+| Power | |
+
+### Rolling Mill
+|**In**|**Out**|
+|---|---|
+| Molten Metal | Components |
+| Water? | |
 | Power | |
 
 ### Powerderizer
