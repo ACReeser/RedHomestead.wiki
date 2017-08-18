@@ -88,11 +88,17 @@
 | CO | CO |
 | Power | |
 
-### Rolling Mill
+### Hot Rolling Mill / Forge 
 |**In**|**Out**|
 |---|---|
 | Molten Metal | Components |
 | Water? | |
+| Power | |
+
+### Cold Rolling Mill / Stamp / Press / CNC
+|**In**|**Out**|
+|---|---|
+| Metal | Components |
 | Power | |
 
 ### Powerderizer
@@ -115,6 +121,10 @@
 [Continuous Casting](https://en.wikipedia.org/wiki/Continuous_casting#Direct_strip_casting)
 
 [Rolling](https://en.wikipedia.org/wiki/Rolling_(metalworking))
+
+[Forging](https://en.wikipedia.org/wiki/Forging)
+
+[CNC](https://en.wikipedia.org/wiki/Numerical_control)
 
 [Methods for Creating Metal Powders on Earth](http://riad.pk.edu.pl/~mnykiel/iim/KTM/MP/DOWNLOAD/pdf/CHAPT02.PDF)
 
