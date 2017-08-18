@@ -55,17 +55,57 @@
 | Oxygen | Power |
 
 ## Resource Refinement
-### Steelmaking
-[Notes on Steelmaking](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.660.8956&rep=rep1&type=pdf)
+
+### Hydrogen Furnace
+|**In**|**Out**|
+|---|---|
+| Metal Ore | Molten Metal |
+| Hydrogen | Water |
+| CO2 | |
+| Power | |
+
+### Electric Arc Furnace
+|**In**|**Out**|
+|---|---|
+| Molten Iron | Molten Steel |
+| Magnesite | CO2 |
+| Oxygen | |
+| Power | |
+
+### Carbonyl Furnace
+|**In**|**Out**|
+|---|---|
+| Molten Iron | Molten Steel |
+| Hydrogen | Water |
+| CO | CO |
+| Power | |
+
+### Powerderizer
+|**In**|**Out**|
+|---|---|
+| Molten Metal | Metal Powder |
+|Water|  |
+| Oxygen | |
+| Power | |
+
+### 3D Printer
+|**In**|**Out**|
+|---|---|
+| Metal Powder | Components |
+| Power |  |
+
+### Research
+[Methods of Steelmaking on Mars](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.660.8956&rep=rep1&type=pdf)
 
 [Continuous Casting](https://en.wikipedia.org/wiki/Continuous_casting#Direct_strip_casting)
 
-### 3D Metal Printing
-[Methods for Creating Metal Powders](http://riad.pk.edu.pl/~mnykiel/iim/KTM/MP/DOWNLOAD/pdf/CHAPT02.PDF)
+[Rolling](https://en.wikipedia.org/wiki/Rolling_(metalworking))
+
+[Methods for Creating Metal Powders on Earth](http://riad.pk.edu.pl/~mnykiel/iim/KTM/MP/DOWNLOAD/pdf/CHAPT02.PDF)
 
 [Direct Metal Laser Sintering](https://en.wikipedia.org/wiki/Selective_laser_sintering)
 
-[Comparison of power requirements](https://sffsymposium.engr.utexas.edu/Manuscripts/2010/2010-25-Baumers.pdf)
+[Comparison of 3D metal printing power requirements](https://sffsymposium.engr.utexas.edu/Manuscripts/2010/2010-25-Baumers.pdf)
 
 ## Implications to Gameplay Design
 Hydrogen needs to be cheap
