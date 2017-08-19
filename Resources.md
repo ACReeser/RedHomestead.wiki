@@ -101,7 +101,7 @@
 | Metal | Components |
 | Power | |
 
-### Powerderizer
+### Atomizer
 |**In**|**Out**|
 |---|---|
 | Molten Metal | Metal Powder |
