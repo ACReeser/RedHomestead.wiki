@@ -132,5 +132,7 @@
 
 [Comparison of 3D metal printing power requirements](https://sffsymposium.engr.utexas.edu/Manuscripts/2010/2010-25-Baumers.pdf)
 
+[Silicon Wafer pulling](http://meroli.web.cern.ch/meroli/Lecture_silicon_floatzone_czochralski.html)
+
 ## Implications to Gameplay Design
 Hydrogen needs to be cheap
