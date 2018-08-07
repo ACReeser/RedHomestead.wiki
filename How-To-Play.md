@@ -2,12 +2,39 @@ Use F1 to bring up the Help menu at any time.
 
 [See here for the keyboard/mouse bindings.](https://github.com/ACReeser/RedHomestead/wiki/Keyboard-Input)
 
+# Tutorials
+Red Homestead has a number of tutorials to teach the basics. These tutorials are accessible from the main menu and cover basic construction and survival.
+
+# Image Gallery Tutorial
+[This Imgur gallery](https://imgur.com/a/NJ7Ndgm) walks through basic gameplay of a number of systems.
+
 # Starting a New Game
-Red Homestead plans to have a very customizable start game, with the ability to select perks and starter equipment. Currently, Quickstart is the only option available.
+Red Homestead has a Customizable colony start, where the player may select perks and starter equipment, but first time players are advised to use Quickstart to start learning how to survive on Mars.
 
 After starting a new game, the player's new Martian colonist is started on Mars with a habitat, starter solar farm and hydrogen tank, and a rover.
 
-# Survival
+# Playing the Game
+Red Homestead is a base-building game with survival elements, so players must construct the basics for their homestead, but after your base is well-established you are free to expand the base as you wish.
+
+## Survival Goals
+* Connect the power cables between your habitat, RTG, and solar panels
+* Construct your airlock
+* Build more solar panels
+* Survive your first bitter cold Martian night on your batteries
+* Hook up the EVA station so you can refill your pack while on the Martian surface
+* Blow off dust from your solar panels after a strom
+
+## Base-building Goals
+* Order equipment from a Drop Pod, Lander, and Rover
+* Build a Workshop and craft advanced suit components
+* Build a Science Lab and run biology experiments and collect geology samples
+* Build a Small or Large Greenhouse and start growing crops
+* Build a Weather Station to get weather reports
+* Mine iron and smelt it into powder
+* Build a Market and start selling components
+
+
+# Survival Concepts
 Red Homestead is a survival base-building game set on the hostile surface of Mars. The five basic needs are, in decreasing order of importance:
 
 1) Oxygen
